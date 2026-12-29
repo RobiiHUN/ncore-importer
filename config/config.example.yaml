@@ -1,0 +1,41 @@
+scheduler:
+  interval_minutes: 360
+  run_on_startup: true
+  history_interval_seconds: 60
+  quiet_hours:
+    enabled: true
+    start: '22:00'
+    end: 08:00
+filters:
+  genres:
+  - action
+  - comedy
+  - thriller
+  - science fiction
+  - adventure
+  genre_match: any
+  max_resolution: 1080
+  max_size_bytes: 10000000000
+  languages:
+  - hu
+  match_mode: all
+  reject_unknown_metadata: true
+source:
+  type: live
+  enabled: false
+  path: /data/source
+  authorized_content: false
+qbittorrent:
+  url: http://qbittorrent:8080
+  category: movies
+  router_tag: ncore-importer
+  save_path: ''
+import:
+  dry_run: true
+  skip_existing: true
+  authorized_content_only: true
+database:
+  path: /data/importer.db
+logging:
+  level: INFO
+  retention_days: 30

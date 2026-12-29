@@ -1,0 +1,17 @@
+.git
+.env
+.env.*
+.venv
+venv
+data
+logs
+backups
+__pycache__
+**/__pycache__
+*.pyc
+*.bak
+*.bak-*
+*.torrent
+*.db
+*.log
+config/approved_torrents.json
